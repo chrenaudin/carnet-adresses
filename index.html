@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Carnet d'adresses</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  </head>
+  <body>
+    <h1>📇 Carnet d'adresses</h1>
+
+    <input type="text" id="search" placeholder="🔍 Rechercher un nom..." />
+
+    <form id="form">
+      <input
+        type="text"
+        id="name"
+        placeholder="Nom"
+        list="nameSuggestions"
+        required
+      />
+      <datalist id="nameSuggestions"></datalist>
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="tel" placeholder="Téléphone" required />
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <table id="contactsTable">
+      <thead>
+        <tr>
+          <th onclick="sortContacts('name')">Nom</th>
+          <th onclick="sortContacts('email')">Email</th>
+          <th onclick="sortContacts('tel')">Téléphone</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="buttons">
+      <button onclick="printPDF()">🖨️ Imprimer</button>
+      <button onclick="exportToExcel()">📥 Exporter Excel</button>
+    </div>
+
+    <div id="printArea" style="display: none;"></div>
+
+
+
+
+
+    
+    <script src="script.js"></script>
+  </body>
+</html>
