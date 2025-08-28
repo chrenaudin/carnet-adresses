@@ -1,0 +1,16 @@
+{
+    "recettes": [
+        {
+            "montant": 1500.0,
+            "description": "Salaire mensuel",
+            "date": "2025-08-28 18:15:57"
+        }
+    ],
+    "depenses": [
+        {
+            "montant": 80.0,
+            "description": "Courses alimentaires",
+            "date": "2025-08-28 18:16:03"
+        }
+    ]
+}
